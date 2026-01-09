@@ -1,4 +1,4 @@
-# OOB SQL Injection – Personal Notes
+# OOB SQL Injection 
 
 Out-of-Band SQL Injection is useful when no query output is returned but the database can write files or communicate externally.
 
